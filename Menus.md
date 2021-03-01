@@ -1,0 +1,22 @@
+This library has implemented two different menus. The PagedMenu you have different sites with text input, perfect solution to make long text shorter.
+The OrderedMenu where you can add choices and a user can select one choice by reacting with an emote.
+
+* PagedMenu
+
+You can create a PagedMenu by creating a instance of the [PagedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/PagedMenu.java) class or you are able to use the PagedMenu Builder like the following example below.
+
+        final PagedMenu pagedMenu = new PagedMenu.Builder()
+                .addUser(member.getUser())
+                .setItemsPerPage(5)
+                .setColor(Color.RED)
+                .setTimeOut(System.currentTimeMillis() + 20000)
+                .setText("Test PagedMenu")
+                .addItems("Text1", "Text2", "Text3", "Text4", "Text5", "Text6", "Text7", "Text8", "Text9", "Text10",
+                        "Text11", "Text12", "Text13", "Text14", "Text15", "Text16")
+                .build();
+
+        pagedMenu.sendMessage(textChannel);
+
+Result: 
+
+https://i.gyazo.com/b83144b434401731e3fd678d5945f9db.mp4
