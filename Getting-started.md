@@ -15,6 +15,6 @@ You can start to create a bot like this following example:
 
 **Additional Features:**
 
-* Activate the command core (You have to set a command invoke the core will only listen to commands with this invoke e.g. "!test"):
+* Setup the command core (You have to set a command invoke the core will only listen to commands with this invoke e.g. "!test"):
 
-discordBot.setupCommandCore("!");
+`discordBot.setupCommandCore("!");`
