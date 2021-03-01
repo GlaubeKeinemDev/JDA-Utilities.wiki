@@ -18,3 +18,9 @@ You can start to create a bot like this following example:
 * Setup the command core (You have to set a command invoke the core will only listen to commands with this invoke e.g. "!test"):
 
 `discordBot.setupCommandCore("!");`
+
+* Setup the logger (You have to set a prompt will be shown in the console like the picture below)
+
+`discordBot.setupLogger(System.getProperty("user.name") + "@DuncansBot $ ");`
+
+![](https://prnt.sc/10a3ogn)
