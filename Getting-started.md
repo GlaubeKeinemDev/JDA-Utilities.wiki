@@ -1,3 +1,19 @@
+Maven dependency:
+
+```xml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+
+<dependency>
+    <groupId>de.glaubekeinemdev</groupId>
+    <artifactId>Discord-Utilities</artifactId>
+    <version>1.1-SNAPSHOT</version>
+    <scope>compile</scope>
+</dependency>
+```
+
 To create a discord bot, just create a new instance of the **DiscordBot** class.
 
 You can start to create a bot like this following example:
