@@ -17,7 +17,7 @@ You can create a PagedMenu by creating a instance of the [PagedMenu](https://git
 
         pagedMenu.sendMessage(textChannel);
 
-Result (Sorry for bad quality): 
+Result (sorry for bad quality): 
 
 ![Loading Result...](https://i.imgur.com/uLHGSO8.gif)
 
@@ -41,3 +41,7 @@ You can create a OrderedMenu by creating a instance of the [OrderedMenu](https:/
                 }).build();
         
         orderedMenu.sendMessage(textChannel);
+
+Result (sorry for bad quality): 
+
+![Loading Result...](https://i.imgur.com/RwMWMVU.gif)
