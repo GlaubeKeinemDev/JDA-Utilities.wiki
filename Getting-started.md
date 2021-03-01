@@ -24,3 +24,6 @@ You can start to create a bot like this following example:
 `discordBot.setupLogger(System.getProperty("user.name") + "@DuncansBot $ ");`
 
 ![](https://i.imgur.com/C1YPRF5.png)
+
+* Overwrite the embedbuilder (You have to create a class which extends the [AbstractEmbedBuilder](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/utils/AbstractEmbedBuilder.java))
+
