@@ -35,3 +35,7 @@ You are able to add an array of Discord roleids only users with this role will b
 You can also add a list of Textchannel ids only in one of these Textchannel the command could be executed, if you enter null the command could be executed everywhere. 
 
 `discordBot.registerCommand(new ExampleCommand(null, null));`
+
+**Result:**
+
+![](https://i.imgur.com/YjdEFHr.png)
