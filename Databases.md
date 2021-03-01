@@ -1,4 +1,4 @@
-This bot brings a full automated file-based database system with it. It is a simple key, value based system. You can add Objects by calling **DataBase#append("Key", myObject)**
+This bot brings a full automated file-based database system with it. It is a simple key, value based system. You can add Objects by calling **DataBase#append("Key", myObject);**
 
 How to create a new database and write a string into it:
 
