@@ -45,6 +45,6 @@ You can start to create a bot like this following example:
 
 `discordBot.setEmbedBuilder(new BotEmbedBuilder());`
 
-* Setup the file based database system, it is very easy just call the method below
+* Setup the file based database system, it is very easy just call the method below. Have a look at [Databases](https://github.com/GlaubeKeinemDev/JDA-Utilities/wiki/Databases) and check out how to use it
 
 `discordBot.setupDataBases());`
