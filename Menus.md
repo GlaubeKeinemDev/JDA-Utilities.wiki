@@ -25,7 +25,7 @@ Result (sorry for bad quality):
 
 You can create a OrderedMenu by creating a instance of the [OrderedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/OrderedMenu.java) class or you are able to use the OrderedMenu Builder like the following example below.
 
-        final OrderedMenu orderedMenu = new OrderedMenu.Builder()
+        final OrderedMenu.Builder builder = new OrderedMenu.Builder()
                 .addUser(member.getUser())
                 .addChoices("Choice1", "Choice2", "Choice3")
                 .useCancelButton()
@@ -33,14 +33,34 @@ You can create a OrderedMenu by creating a instance of the [OrderedMenu](https:/
                 .setText("Select your choice")
                 .setColor(Color.RED)
                 .setDescription("Hello i am a OrderedMenu")
-                .setTimeOut(System.currentTimeMillis() + 20000)
-                .setAction((actualMessage, integer) -> {
-                    
-                    textChannel.sendMessage("You selected Choice " + integer).queue();
-                    
-                }).build();
+                .setTimeOut(System.currentTimeMillis() + 20000);
+
+        builder.setAction((orderedMenu, integer) -> {
+            textChannel.sendMessage("You selected Choice " + integer).queue();
+        });
+
+        builder.build().sendMessage(textChannel);
+
+**If you want to remove the menu after one choice by a member then use code like this:**
+
+        final OrderedMenu.Builder builder = new OrderedMenu.Builder()
+                .addUser(member.getUser())
+                .addChoices("Choice1", "Choice2", "Choice3")
+                .useCancelButton()
+                .useNumbers()
+                .setText("Select your choice")
+                .setColor(Color.RED)
+                .setDescription("Hello i am a OrderedMenu")
+                .setTimeOut(System.currentTimeMillis() + 20000);
+
+        builder.setAction((orderedMenu, integer) -> {
+            orderedMenu.setCancelled(true);
+            orderedMenu.getMessage().clearReactions().queue();
+            
+            orderedMenu.getMessage().editMessage("You selected Choice " + integer).queue();
+        });
         
-        orderedMenu.sendMessage(textChannel);
+        builder.build().sendMessage(textChannel);
 
 Result (sorry for bad quality): 
 
