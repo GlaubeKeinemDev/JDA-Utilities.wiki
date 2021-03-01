@@ -1,6 +1,6 @@
 To create you own command you have to create a class which extends the [Command](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/commands/core/Command.java) class.
 
-public class ExampleCommand extends Command {
+`public class ExampleCommand extends Command {`
 
     public ExampleCommand(String[] neededPermissionRoles, List<String> availableChannels) {
         super(neededPermissionRoles, availableChannels);
