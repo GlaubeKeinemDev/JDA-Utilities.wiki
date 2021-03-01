@@ -65,7 +65,9 @@ You can create a OrderedMenu by creating a instance of the [OrderedMenu](https:/
 Result (sorry for bad quality):
  
 * Example 1:
+
 ![Loading Result...](https://i.imgur.com/RwMWMVU.gif)
 
 * Example 2:
+
 ![Loading Result...](https://i.imgur.com/w3vTJli.gif)
