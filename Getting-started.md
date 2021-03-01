@@ -27,3 +27,5 @@ You can start to create a bot like this following example:
 
 * Overwrite the embedbuilder (You have to create a class which extends the [AbstractEmbedBuilder](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/utils/AbstractEmbedBuilder.java))
 
+`discordBot.setEmbedBuilder(new BotEmbedBuilder());`
+
