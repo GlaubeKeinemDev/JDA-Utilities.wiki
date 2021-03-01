@@ -24,3 +24,20 @@ Result (Sorry for bad quality):
 * OrderedMenu
 
 You can create a OrderedMenu by creating a instance of the [OrderedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/OrderedMenu.java) class or you are able to use the OrderedMenu Builder like the following example below.
+
+        final OrderedMenu orderedMenu = new OrderedMenu.Builder()
+                .addUser(member.getUser())
+                .addChoices("Choice1", "Choice2", "Choice3")
+                .useCancelButton()
+                .useNumbers()
+                .setText("Select your choice")
+                .setColor(Color.RED)
+                .setDescription("Hello i am a OrderedMenu")
+                .setTimeOut(System.currentTimeMillis() + 20000)
+                .setAction((actualMessage, integer) -> {
+                    
+                    textChannel.sendMessage("You selected Choice " + integer).queue();
+                    
+                }).build();
+        
+        orderedMenu.sendMessage(textChannel);
