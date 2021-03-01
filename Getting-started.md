@@ -23,4 +23,4 @@ You can start to create a bot like this following example:
 
 `discordBot.setupLogger(System.getProperty("user.name") + "@DuncansBot $ ");`
 
-![](https://imgur.com/C1YPRF5)
+![](https://i.imgur.com/C1YPRF5.png)
