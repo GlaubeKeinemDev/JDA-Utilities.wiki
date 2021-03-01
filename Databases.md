@@ -11,3 +11,11 @@ How to create a new database and write a string into it:
 Get the string from the Database is not very difficult:
 
         discordBot.getDataBaseManager().getDataBase("TestDataBase").getString("MyDataBaseTest");
+
+How the file will be look like:
+
+{
+  "dataBaseEntry": {
+    "MyDataBaseTest": "Hello"
+  }
+}
