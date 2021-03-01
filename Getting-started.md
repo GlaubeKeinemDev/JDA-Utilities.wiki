@@ -12,3 +12,9 @@ You can start to create a bot like this following example:
             e.printStackTrace();
             System.out.println("Error while starting the Bot");
         }
+
+**Additional Features:**
+
+* Activate the command core (You have to set a command invoke the core will only listen to commands with this invoke e.g. "!test"):
+
+discordBot.setupCommandCore("!");
