@@ -19,4 +19,4 @@ You can create a PagedMenu by creating a instance of the [PagedMenu](https://git
 
 Result: 
 
-https://i.gyazo.com/b83144b434401731e3fd678d5945f9db.mp4
+[![](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://i.gyazo.com/b83144b434401731e3fd678d5945f9db.mp4 "Video Title")
