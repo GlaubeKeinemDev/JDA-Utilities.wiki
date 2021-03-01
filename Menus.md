@@ -17,6 +17,6 @@ You can create a PagedMenu by creating a instance of the [PagedMenu](https://git
 
         pagedMenu.sendMessage(textChannel);
 
-Result: 
+Result (Sorry for bad quality): 
 
 ![Loading Result...](https://i.imgur.com/uLHGSO8.gif)
