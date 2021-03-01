@@ -55,13 +55,17 @@ You can create a OrderedMenu by creating a instance of the [OrderedMenu](https:/
 
         builder.setAction((orderedMenu, integer) -> {
             orderedMenu.setCancelled(true);
-            orderedMenu.getMessage().clearReactions().queue();
-            
-            orderedMenu.getMessage().editMessage("You selected Choice " + integer).queue();
+            orderedMenu.getEffectiveMessage().delete().queue();
+
+            textChannel.sendMessage("You selected Choice " + integer).queue();
         });
         
         builder.build().sendMessage(textChannel);
 
-Result (sorry for bad quality): 
-
+Result (sorry for bad quality):
+ 
+* Example 1:
 ![Loading Result...](https://i.imgur.com/RwMWMVU.gif)
+
+* Example 2:
+![Loading Result...](https://i.imgur.com/w3vTJli.gif)
