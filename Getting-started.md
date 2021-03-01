@@ -2,7 +2,7 @@ To create a discord bot, just create a new instance of the **DiscordBot** class.
 
 You can start to create a bot like this following example:
 
-        `try {`
+        try {
             final DiscordBot discordBot = new DiscordBot("MyTokenHere", OnlineStatus.ONLINE);
 
             discordBot.start();
