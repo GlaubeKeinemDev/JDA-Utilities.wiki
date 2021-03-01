@@ -19,4 +19,4 @@ You can create a PagedMenu by creating a instance of the [PagedMenu](https://git
 
 Result: 
 
-![Loading Result...](https://i.gyazo.com/b83144b434401731e3fd678d5945f9db.mp4)
+![Loading Result...](https://i.imgur.com/uLHGSO8.gif)
