@@ -14,8 +14,8 @@ Get the string from the Database is not very difficult:
 
 How the file will be look like:
 
-{
-  "dataBaseEntry": {
-    "MyDataBaseTest": "Hello"
-  }
-}
+`{`
+  `"dataBaseEntry": {`
+    `"MyDataBaseTest": "Hello"`
+  `}`
+`}`
