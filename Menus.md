@@ -20,3 +20,7 @@ You can create a PagedMenu by creating a instance of the [PagedMenu](https://git
 Result (Sorry for bad quality): 
 
 ![Loading Result...](https://i.imgur.com/uLHGSO8.gif)
+
+* OrderedMenu
+
+You can create a OrderedMenu by creating a instance of the [OrderedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/OrderedMenu.java) class or you are able to use the OrderedMenu Builder like the following example below.
