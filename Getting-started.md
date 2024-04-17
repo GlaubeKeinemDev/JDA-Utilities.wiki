@@ -1,4 +1,4 @@
-Maven dependency (Gradle Dependency in Readme file):
+Maven Dependency:
 
 ```xml
 <repository>
@@ -9,9 +9,20 @@ Maven dependency (Gradle Dependency in Readme file):
 <dependency>
     <groupId>com.github.GlaubeKeinemDev</groupId>
     <artifactId>JDA-Utilities</artifactId>
-    <version>1.0-RELEASE</version>
+    <version>1.0-FINAL-RELEASE</version>
     <scope>compile</scope>
 </dependency>
+```
+
+Gradle Dependency:
+```xml
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.GlaubeKeinemDev:JDA-Utilities:1.0-FINAL-RELEASE'
+}
 ```
 
 To create a discord bot, just create a new instance of the **DiscordBot** class.
