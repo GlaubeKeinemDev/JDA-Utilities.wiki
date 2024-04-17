@@ -1,9 +1,14 @@
 This library has implemented two different menus. The PagedMenu you have different sites with text input, perfect solution to make long text shorter.
 The OrderedMenu where you can add choices and a user can select one choice by reacting with an emote.
 
+**NOTE:** _It is recommended to use the Menu Builder. Call `"YourMenu.Builder()"` to have access to the builder class e.g. `PagedMenu.Builder()`. If you didn't enable the menus errors get thrown. Please reed [Getting started](https://github.com/GlaubeKeinemDev/JDA-Utilities/wiki/Getting-started) to figure out how to enable the menus_
+
+
 * PagedMenu
 
-You can create a PagedMenu by creating a instance of the [PagedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/PagedMenu.java) class or you are able to use the PagedMenu Builder like the following example below.
+You can create a PagedMenu by creating a instance of the [PagedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/PagedMenu.java) class. The Builder is called in the example below.
+
+**You only need to provide at least 1 item. Thats everything**
 
         final PagedMenu pagedMenu = new PagedMenu.Builder()
                 .addUser(member.getUser())
@@ -23,7 +28,9 @@ Result (sorry for bad quality):
 
 * OrderedMenu
 
-You can create a OrderedMenu by creating a instance of the [OrderedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/OrderedMenu.java) class or you are able to use the OrderedMenu Builder like the following example below.
+You can create a OrderedMenu by creating a instance of the [OrderedMenu](https://github.com/GlaubeKeinemDev/JDA-Utilities/blob/master/src/main/java/de/glaubekeinemdev/discordutilities/menus/OrderedMenu.java) class. The Builder is called in the example below.
+
+**You need to provide at least 1 choice and handle the "action" function which returns a Consumer. Thats everything**
 
         final OrderedMenu.Builder builder = new OrderedMenu.Builder()
                 .addUser(member.getUser())
