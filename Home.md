@@ -6,4 +6,4 @@ JDA-Utilities is a high performance asynchronous Discord [JDA](https://github.co
 
 You want to start develop your own discordbot? Have a look at [Getting started](https://github.com/GlaubeKeinemDev/JDA-Utilities/wiki/Getting-started)
 
-_Wiki-Status » Up-to-date (Last Update: 01.03.2021)_
+_Wiki-Status » Up-to-date (Last Update: 18.04.2024)_
