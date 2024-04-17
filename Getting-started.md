@@ -40,6 +40,8 @@ You can start to create a bot like this following example:
             System.out.println("Error while starting the Bot");
         }
 
+`discordBot.start()` returns an JDA instance. Every important Cacheflag and GatewayIntent is set automatically. You are able to add other GatewayIntents with `DiscordBot#addCustomGateWayIntent()`. You can also add a custom CacheFlag use: `DiscordBot#addCustomCacheFlag()`. It should be easy to understand but be sure to adjust the GatewayIntents/Cacheflags *BEFORE* calling the `start()` function.
+
 **Additional Features:**
 
 * Setup the command core (You have to set a command invoke the core will only listen to commands with this invoke e.g. "!test"):
