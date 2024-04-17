@@ -1,4 +1,4 @@
-Maven dependency:
+Maven dependency (Gradle Dependency in Readme file):
 
 ```xml
 <repository>
@@ -9,7 +9,7 @@ Maven dependency:
 <dependency>
     <groupId>com.github.GlaubeKeinemDev</groupId>
     <artifactId>JDA-Utilities</artifactId>
-    <version>1.3-SNAPSHOT</version>
+    <version>1.0-RELEASE</version>
     <scope>compile</scope>
 </dependency>
 ```
@@ -48,3 +48,7 @@ You can start to create a bot like this following example:
 * Setup the file based database system, it is very easy just call the method below. Have a look at [Databases](https://github.com/GlaubeKeinemDev/JDA-Utilities/wiki/Databases) and check out how to use it
 
 `discordBot.setupDataBases());`
+
+* Setup the menu system (only if you create and use the menus. Look at the [menu](https://github.com/GlaubeKeinemDev/JDA-Utilities/wiki/Menus) tab. This function can only be called after the `start();` function got successfully called and there is a JDA instance
+
+`discordBot.useMenus());`
